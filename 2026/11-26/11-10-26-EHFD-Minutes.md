@@ -74,7 +74,7 @@ Bylaws
 ## Bills
 Bills for the month totaled $5115.58
 
-**Motion to accept Bills by Kevin, seconded by Ted Hilts. All in favor**
+**Motion to accept Bills by Kevin, seconded by Ted Hilts. All in favor.**
 
 ## Applications/Elections to Membership
 Joe Gillard
@@ -95,7 +95,7 @@ Thank Yous:
 Alan Elthorp, John Lawrence, and Butch Parese
 * Excused for meetings from November to sometime April winter
 
-**Motion to send Heidlberg Museum $100 by Rob Schrader seconded by Rob Nysapany**
+**Motion to send Heidlberg Museum $100 by Rob Schrader seconded by Rob Nysapany.**
 * December 4th or 5th.
 
 Keystone Fireworks
@@ -127,7 +127,7 @@ Motion to accept CJ's bid by Alan seconded by Rob Schrader
 
 Christmas parade (Newport/Middleville)
 * December 19th. Lineup 5-5:15. Paddy Jeans
-* **Motion made to attend by Rob Schrader, seconded by Kevin Saltis**
+* **Motion made to attend by Rob Schrader, seconded by Kevin Saltis.**
 
 Calling hours for Newport Chief this Friday
 * Class A at 5pm
