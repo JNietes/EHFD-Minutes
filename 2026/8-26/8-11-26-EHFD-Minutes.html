@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>8-26-EHFD-Minutes.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> or <div class="page"></div> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="east-herkimer-fire-department-regular-meeting">East Herkimer Fire Department Regular Meeting</h1>
+<p>8-11-26</p>
+<p>Meeting called to order at 7pm.</p>
+<p>Pledge led by Chief Hilts.</p>
+<p>Kevin Saltis appointed Sergeant at Arms.</p>
+<h2 id="treasurers-report">Treasurer's Report</h2>
+<p>See attached.</p>
+<p>Robert Schrader's requests:</p>
+<ul>
+<li>The $100 to come out of two percent fund.</li>
+<li>CD on the Treasurer’s report from now on.</li>
+<li>A separate account for fundraisers.</li>
+</ul>
+<p>Motion to accept Treasurer's Report by Justin Tero, seconded by Kevin Saltis. All in favor.</p>
+<h2 id="chiefs-report">Chief's Report</h2>
+<p>See attached.</p>
+<p>Motion to accept Chief's Report by Robert Schrader, seconded by Jeff Gilbo. All in favor.</p>
+<h2 id="chaplains-report">Chaplain's Report</h2>
+<p>Thank you to those who attended Mr.Maguire's funeral.</p>
+<p>A card for Doug Barton's Uncle who died in Dodgeville is available to sign.</p>
+<h2 id="committee-reports">Committee Reports</h2>
+<p>Chicken BBQ 8/22/26 from 12-3p</p>
+<ul>
+<li>Turn in tickets today. Tickets and money by the 20th.</li>
+<li>250 chickens next Thursday. Carlo Mossey.</li>
+<li>Brownies Donated by Hannafords.</li>
+</ul>
+<p>Sell more tickets for Gun Raffle.  Registration open for 5k run.</p>
+<h2 id="bills">Bills</h2>
+<p>Bills for the month totaled $5,537.13.</p>
+<p>Motion to accept Bills by Andy Benedict, seconded by Nick Pettuchi. All in favor</p>
+<h2 id="applicationselections-to-membership">Applications/Elections to Membership</h2>
+<p>Sarah Williams voted in for department photographer.</p>
+<p>John P, Phoenix, and Shelby have reached 1 year of membership.</p>
+<h2 id="unfinished-business">Unfinished Business</h2>
+<p>Thank you card from family of Barbara J. Murphy.</p>
+<p>Recieved invite to DHSES 29th memorial ceremony.</p>
+<p>Commission capped at $1000 at the banquet.</p>
+<p>President Blake turned in a letter to increase rent. $1300 in rent for the next 2 years.</p>
+<p>Cindy: March 12, 2025 hall rentals closed. Need to provide new policy now that hall is open again.</p>
+<p>Pinsky Board of Director and Executive Officer Training. $350 per attendee.</p>
+<p>Ilion Marine Corps: October 3rd invite to Veterans and Responder picnic.</p>
+<p>Richfield Springs: Cornhole tournament August 22nd.</p>
+<p>Robert Mihevec: Suggested several station renovations that should have priority over the new shed.</p>
+<p>Blake: A shed would cost 3365 delivered 12 by 16. The budget is $4000 (The entire building fund). Tabled for next month.</p>
+<p>Motion to spend no more than $2,000 on cameras from the building fund by Nysapany, seconded by Dan Wellington.</p>
+<p>Station security camera estimates:</p>
+<ul>
+<li>~$600 - $1200 for initial installation?</li>
+<li>Ring camera for $100 each. $100 per year</li>
+</ul>
+<p>Received green light from commission and midstate to provide EMS support for varsity football games.</p>
+<p>Waiting for a $1000 banquet check. Voucher.</p>
+<h2 id="new-busineess">New Busineess</h2>
+<p>Motion to approve $1500 of fire prevention supplies by Robert Schrader, seconded by Adam Saltis.</p>
+<p>Motion to spend up to $1000 on front of station renovations (Paint, digital sign, pressure washing) by Robert Schrader, seconded by Nick Pettuchi.</p>
+<p>Dan Wellington: Nees someone to maintain soap dispensers and water softener. (Dead mice found in softener)</p>
+<p>Plaques for Susan Scialdo and barb Murphey needed in hall.</p>
+<p>Blake will contact Mr. Kritzer for department photos for ~39 members.</p>
+<p>Dan Wellington recommended adding ads to department yearbook.</p>
+<p>The department won 3 trophies from Newport parade.</p>
+<p>Richard Robert will try to attend Ladies Auxiliary Meeting.</p>
+<p>Minigolf tournament?</p>
+<p>For $65 the department physical can be used for the DOT physical.</p>
+<h2 id="reading-of-the-minutes-for-omissions-and-errors">Reading of the Minutes for Omissions and Errors</h2>
+<p>Motion to accept minutes by Nick Pettuchi, seconded by Dan Wellington. All in favor.</p>
+<h2 id="role-call">Role Call</h2>
+<p>26 members present.</p>
+<h2 id="closing-prayer">Closing Prayer</h2>
+<p>Led by Duke Pedrick.</p>
+<h2 id="close-the-meeting">Close the Meeting</h2>
+<p>Motion to adjourn by Ted Hilts III, seconded by Jeff Gilbo. All in favor.</p>
+
+</body>
+</html>
