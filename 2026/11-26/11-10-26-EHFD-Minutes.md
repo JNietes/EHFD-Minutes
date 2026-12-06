@@ -10,17 +10,18 @@ Kevin Saltis appointed Sergeant at Arms.
 ## Treasurer's Report
 See attached.
 
-Motion to accept Treasurer's Report by Andy Benedict, seconded by Jeff Gilbo. All in favor.
+**Motion to accept Treasurer's Report by Andy Benedict, seconded by Jeff Gilbo. All in favor.**
 
 ## Chief's Report
 See attached.
 
 Need to vote for Joe Gillard. Background check good.
 
-Motion to accept Chief's Report by Rob Schrader, seconded by Dylan. by All in favor.
+**Motion to accept Chief's Report by Rob Schrader, seconded by Dylan. All in favor.**
 
 ## Chaplain's Report
 Thanksgiving service at 9:45am
+
 Leon's and Ray doing well
 
 ## Board of Directors
@@ -28,16 +29,21 @@ N/A
 
 ## Committee Reports
 Banquet: 
-* Mohawk Legion: $250
-* VFW: free
-* Date: April 3rd or 10th 17th etc at VFW
-* Both allow outside caterers
-* Late April usually at Elks Club
-* Marine Core Ilion: 
-  * To Rent: Free
-  * Bartender: $50
+* VFW:
+  * Cost: free
+  * Date: A Monday in April starting (3rd, 10th, 17th, etc)
+  * Allows caterer
+* Mohawk Legion:
+  * Cost: $250
+  * Allows caterer
+* Elk's Club:
+  * Date: Late April
+* Marine Core Ilion:
+  * Cost: 
+    * To rent: Free
+    * Bartender: $50 
 
-BBQ:
+Chicken BBQ:
 * Second Weekend in March (14th)
 * 500 Chickens
 
@@ -47,24 +53,28 @@ Gun Raffle:
 * 24 more departments with tickets
 
 Halloween events:
-* At school: Successful. 400 kids. Expected to happen yearly
-* Hayride: No chairman to coordinate refreshments in hall
+* At elementary school: 
+  * Successful 
+  * 400 kids 
+  * Expected to happen yearly
+* Station Hayride: 
+  * Need a chairman to coordinate refreshments in hall 
 
 Breakfast with Santa:
-* Date December 12th. 9a to noon
+* Date: December 12th, 9am to noon
 
 Nominating Committee
 * Will meet after this meeting 
 
 Bylaws
-* Blake typed up all the changes. Rich Roberts will post soon
+* Blake finished typing up all changes. Rich Roberts will post soon
 * All changes in red
 * Will vote on them next meeting
 
 ## Bills
-Bills for the month totaled 5115.58
+Bills for the month totaled $5115.58
 
-Motion to accept Bills by Kevin, seconded by Ted Hilts. All in favor
+**Motion to accept Bills by Kevin, seconded by Ted Hilts. All in favor**
 
 ## Applications/Elections to Membership
 Joe Gillard
@@ -72,35 +82,29 @@ Joe Gillard
 * Voted in 
 
 Brendon Kent
-* Nysapany will speak with him 
+* Nysapany will speak with him about application
+  * Missing signature 
 
 ## Unfinished Business
 Thank Yous:
-* Paul Maguire for funeral
-* Christine Leskovik for relative
+* From Kathy Maguire for Paul Maguire's funeral
+* From Christine Leskovek for relative in Valley Residential
   * $1000 check
   * Department will send thank you back
 
-Alan Elthorp
+Alan Elthorp, John Lawrence, and Butch Parese
 * Excused for meetings from November to sometime April winter
 
-John Lawrence
-* Excused for meetings from November to sometime April winter
-* Working day shifts
-
-Butch
-
-Heidlberg Museumm (Roll Donor)
-* Motion to send $100 by Rob Seconded by Nysapany
+**Motion to send Heidlberg Museum $100 by Rob Schrader seconded by Rob Nysapany**
 * December 4th or 5th.
 
 Keystone Fireworks
-* No
 * Set up a tent and sell fireworks for a cut of profits
+* Decided not to participate
 
 FASNY Fireman Home Annual Holiday Appeal
 
-Rob: Motion to send $100 seconded by Andy
+**Motion to send FASNY $100 by Rob Schrader, seconded by Andy Benedict.**
 
 Cameras and computer:
 * Still need to purchase both
@@ -109,25 +113,24 @@ Gun Raffle
 * Still need to send $4000 to sticks and stones
 
 ## New Business
-Ladies Auxillary:
+Ladies Auxiliary:
 * Donation for warming tree 
-  * Rob Nysapany, Rob Schrader $250 
+  * **Motion made by Rob Nysapany to contribute $250 for warming tree seconded by Rob Schrader.**
 * First bingo next week. Open at 2:30 starts at 4:00p
 
 ## Good of the Organization
 Bids for snow ploughing:
-* None additional recieved
+* None additional received
 
 Motion to accept CJ's bid by Alan seconded by Rob Schrader
 * $150 for all parts of station. Additional $150 if heavy snowfall
 
-Christmas parade (Newport/Middlevill)
+Christmas parade (Newport/Middleville)
 * December 19th. Lineup 5-5:15. Paddy Jeans
-
-Motion made by Rob Schrader, seconded by Kevin Saltis
+* **Motion made to attend by Rob Schrader, seconded by Kevin Saltis**
 
 Calling hours for Newport Chief this Friday
-* Class A at 5pm.
+* Class A at 5pm
 * Funeral in Newport
 
 Committee for banquet will start to meet
@@ -138,11 +141,8 @@ Butch: Can bring cookers down for next BBQ
 
 Dues due by annual meeting
 
-
-12 Big Moose
-24 more departments with tickets
 ## Reading of the Minutes for Omissions and Errors
-Motion to accept minutes by Nysapany, seconded by Nick P. All in favor.
+**Motion to accept minutes by Nysapany, seconded by Nick P. All in favor.**
 
 ## Role Call
 19 members present.
@@ -151,4 +151,4 @@ Motion to accept minutes by Nysapany, seconded by Nick P. All in favor.
 Led by Robert Nysapany.
 
 ## Close the Meeting
-Motion to adjourn by Dylan, seconded by Butch. All in favor.
+**Motion to adjourn by Dylan, seconded by Butch. All in favor.**
