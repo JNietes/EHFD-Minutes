@@ -1,5 +1,5 @@
 # East Herkimer Fire Department Regular Meeting
-8-11-26
+DATE
 
 Meeting called to order at 7pm.
 
@@ -10,12 +10,12 @@ Kevin Saltis appointed Sergeant at Arms.
 ## Treasurer's Report
 See attached.
 
-Motion to accept Treasurer's Report by MEMBER, seconded by MEMBER. All in favor.
+**Motion to accept Treasurer's Report by MEMBER, seconded by MEMBER. All in favor.**
 
 ## Chief's Report
 See attached.
 
-Motion to accept Chief's Report by MEMBER, seconded by MEMBER. by All in favor.
+**Motion to accept Chief's Report by MEMBER, seconded by MEMBER. by All in favor.**
 
 ## Chaplain's Report
 
@@ -24,7 +24,7 @@ Motion to accept Chief's Report by MEMBER, seconded by MEMBER. by All in favor.
 ## Bills
 Bills for the month totaled TOTAL
 
-Motion to accept Bills by MEMBER, seconded by MEMBER. All in favor
+**Motion to accept Bills by MEMBER, seconded by MEMBER. All in favor.**
 
 ## Applications/Elections to Membership
 
@@ -35,7 +35,7 @@ Motion to accept Bills by MEMBER, seconded by MEMBER. All in favor
 ## Good of the Organization
 
 ## Reading of the Minutes for Omissions and Errors
-Motion to accept minutes by MEMBER, seconded by MEMBER. All in favor.
+**Motion to accept minutes by MEMBER, seconded by MEMBER. All in favor.**
 
 ## Role Call
 X members present.
@@ -44,4 +44,4 @@ X members present.
 Led by Duke Pedrick.
 
 ## Close the Meeting
-Motion to adjourn by MEMBER, seconded by MEMBER. All in favor.
+**Motion to adjourn by MEMBER, seconded by MEMBER. All in favor.**
